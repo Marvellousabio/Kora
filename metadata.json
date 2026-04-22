@@ -1,0 +1,9 @@
+{
+  "name": "Kora",
+  "description": "Premium real-time collaborative code interview platform with live editor sync, video calls, and AI assistance.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ],
+  "majorCapabilities": []
+}
